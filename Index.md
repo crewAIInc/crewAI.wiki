@@ -1,5 +1,5 @@
 ## Core Concepts
-- [Understanding Agents](#understanding-agents)[WIP]
+- [Understanding Agents](Understanding-Agents)
 - [Defining Tasks](#defining-tasks)[WIP]
 - [Managing Processes](#managing-processes)[WIP]
 - [Collaboration and Delegation](#collaboration-and-delegation)[WIP]
