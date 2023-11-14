@@ -3,6 +3,7 @@
 - [Defining Tasks](Defining-Tasks)
 - [Managing Processes](Managing-Processes)
 - [Collaboration and Delegation](Delegation-and-Collaboration)
+- [Agent Tools](Agent-Tools)
 
 ## How-To Guides
 - [Customizing Agents](Customizing-Agents)
