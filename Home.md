@@ -2,10 +2,10 @@
 - [Understanding Agents](Understanding-Agents)
 - [Defining Tasks](Defining-Tasks)
 - [Managing Processes](Managing-Processes)
-- [Collaboration and Delegation](#collaboration-and-delegation)[WIP]
+- [Collaboration and Delegation](Delegation-and-Collaboration)
 
 ## How-To Guides
-- [Customizing Agents](#customizing-agents)[WIP]
+- [Customizing Agents](Customizing-Agents)
 - [Creating Tasks with Tools](#creating-tasks-with-tools)[WIP]
 - [Setting Up Sequential Processes](#setting-up-sequential-processes)[WIP]
 - [Advanced Process Management](#advanced-process-management)[WIP]
