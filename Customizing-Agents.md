@@ -29,6 +29,7 @@ from langchain.utilities import GoogleSerperAPIWrapper
 # Initialize SerpAPI tool with your API key
 os.environ["OPENAI_API_KEY"] = ""
 
+search = GoogleSerperAPIWrapper()
 # Create tool to be used by agent
 serper_tool = Tool(
   name="Intermediate Answer",
