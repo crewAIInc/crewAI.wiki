@@ -1,7 +1,3 @@
-# Collaboration and Delegation in CrewAI
-
-CrewAI is not just about individual AI agents working in isolation; it's about teamwork. The real power of CrewAI lies in its ability to foster collaboration and delegate tasks among agents. This page explores how agents in CrewAI collaborate to achieve common goals and how delegation is seamlessly handled within the framework.
-
 ## Collaboration: Teamwork Makes the Dream Work
 
 In CrewAI, collaboration is the cornerstone of agent interaction. Agents are designed to work together by sharing information, requesting assistance, and combining their skills to complete tasks more efficiently.
