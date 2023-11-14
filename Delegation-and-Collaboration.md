@@ -1,8 +1,6 @@
-# Collaboration: Teamwork Makes the Dream Work
+# How Agents Collaborate:
 
 In CrewAI, collaboration is the cornerstone of agent interaction. Agents are designed to work together by sharing information, requesting assistance, and combining their skills to complete tasks more efficiently.
-
-## How Agents Collaborate:
 
 - **Information Sharing**: Agents can share findings and data amongst themselves to ensure all members are informed and can contribute effectively.
 - **Task Assistance**: If an agent encounters a task that requires additional expertise, it can seek the help of another agent with the necessary skill set.
