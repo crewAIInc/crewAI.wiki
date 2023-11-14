@@ -1,5 +1,3 @@
-Welcome to the CrewAI Wiki!
-
 ## Getting Started
 - [Introduction to CrewAI](#introduction-to-crewai)
 - [Installation Guide](#installation-guide)
