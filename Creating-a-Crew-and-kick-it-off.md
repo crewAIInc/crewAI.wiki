@@ -11,16 +11,16 @@ from crewai import Agent
 
 # Create a researcher agent
 researcher = Agent(
-  role='Researcher',
+  role='Senior Researcher',
   goal='Discover groundbreaking technologies',
-  backstory='A curious mind fascinated by cutting-edge innovation and the potential to change the world.'
+  backstory='A curious mind fascinated by cutting-edge innovation and the potential to change the world, you know everything about tech.'
 )
 
 # Create a writer agent
 writer = Agent(
   role='Writer',
   goal='Craft compelling stories about tech discoveries',
-  backstory='A creative soul who translates complex tech jargon into engaging narratives for the masses.'
+  backstory='A creative soul who translates complex tech jargon into engaging narratives for the masses, you write using simple words in a friendly and inviting tone that does not sounds like AI.'
 )
 ```
 
