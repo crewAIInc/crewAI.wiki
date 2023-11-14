@@ -41,7 +41,7 @@ research_task = Task(
 
 # Task for the writer
 write_task = Task(
-  description='Write an article on AI advancements',
+  description='Write an article on AI advancements leveraging the research made by the researcher on your crew.',
   agent=writer  # Assigning the task to the writer
 )
 ```
