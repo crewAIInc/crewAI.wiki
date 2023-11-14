@@ -1,6 +1,3 @@
-## Getting Started
-- [Your First CrewAI Project](#your-first-crewai-project)[WIP]
-
 ## Core Concepts
 - [Understanding Agents](#understanding-agents)[WIP]
 - [Defining Tasks](#defining-tasks)[WIP]
