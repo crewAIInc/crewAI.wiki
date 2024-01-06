@@ -9,6 +9,7 @@
 - [Customizing Agents](Customizing-Agents)
 - [Creating Tasks](Creating-Tasks)
 - [Creating a Crew and kick it off](Creating-a-Crew-and-kick-it-off)
+- [Human Input on Execution](Human-Input-on-Execution)
 
 ## Examples and Tutorials
 - [Building a Customer Service Crew](#building-a-customer-service-crew)[WIP]
