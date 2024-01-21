@@ -10,6 +10,7 @@ Example:
 import os
 from crewai import Agent, Task, Crew, Process
 from langchain.tools import DuckDuckGoSearchRun
+from langchain.agents import load_tools
 
 search_tool = DuckDuckGoSearchRun()
 
